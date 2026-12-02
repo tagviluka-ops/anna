@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Anna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Caveat:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Shared SVG art: gradients + reusable symbols (snacks, hippo head). Don't delete. -->
+<svg class="defs" aria-hidden="true"><defs>
+<radialGradient id="gBody" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#b9b4d6"/><stop offset="1" stop-color="#7a7596"/></radialGradient>
+<linearGradient id="gSnout" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6d2e8"/><stop offset="1" stop-color="#a39ec4"/></linearGradient>
+<linearGradient id="gTofu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8a24a"/><stop offset="1" stop-color="#a8581f"/></linearGradient>
+<linearGradient id="gPetal" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f08fb0"/><stop offset="1" stop-color="#ffe6ef"/></linearGradient>
+<linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd9a0"/><stop offset="1" stop-color="#d99a4e"/></linearGradient>
+<symbol id="tofu" viewBox="0 0 60 60"><rect x="4" y="18" width="52" height="34" rx="6" fill="#c0392b"/><rect x="4" y="18" width="52" height="8" rx="4" fill="#e5594a"/><rect x="9" y="25" width="19" height="17" rx="3" fill="url(#gTofu)"/><rect x="31" y="25" width="19" height="17" rx="3" fill="url(#gTofu)"/><path d="M12 29q5-3 12 0M34 29q5-3 12 0" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none"/><rect x="14" y="43" width="32" height="8" rx="3" fill="#fff8e6"/><text x="30" y="49.5" font-size="6.5" font-weight="700" text-anchor="middle" fill="#7a1f16" font-family="DM Sans,sans-serif">Lunter</text><text x="30" y="14" font-size="6" text-anchor="middle" fill="#7a1f16" font-family="DM Sans,sans-serif">teriyaki tofu</text></symbol>
+<symbol id="almond" viewBox="0 0 60 60"><path d="M16 14l14-9 14 9z" fill="#c9a97c"/><rect x="16" y="14" width="28" height="42" rx="3" fill="#e9d3ae"/><rect x="16" y="14" width="9" height="42" fill="#fff" fill-opacity=".25"/><rect x="16" y="30" width="28" height="13" fill="#7a4e2a"/><text x="30" y="26" font-size="7.5" font-weight="700" text-anchor="middle" fill="#5a3a1c" font-family="DM Sans,sans-serif">Alpro</text><text x="30" y="39" font-size="5.5" text-anchor="middle" fill="#fff" font-family="DM Sans,sans-serif">Barista</text><ellipse cx="30" cy="50" rx="4" ry="5.5" fill="#d9a066"/></symbol>
+<symbol id="vanilla" viewBox="0 0 60 60"><path d="M16 14l14-9 14 9z" fill="#e8d98a"/><rect x="16" y="14" width="28" height="42" rx="3" fill="#fff4c4"/><rect x="16" y="14" width="9" height="42" fill="#fff" fill-opacity=".4"/><rect x="16" y="30" width="28" height="13" fill="#e8a8c0"/><text x="30" y="26" font-size="7.5" font-weight="700" text-anchor="middle" fill="#6b4a2a" font-family="DM Sans,sans-serif">Alpro</text><text x="30" y="39" font-size="5" text-anchor="middle" fill="#fff" font-family="DM Sans,sans-serif">Vanilla</text><path d="M30 46c-5-4-3-8 0-6 3-2 5 2 0 6z" fill="#e5594a"/></symbol>
+<symbol id="avocado" viewBox="0 0 60 60"><path d="M30 6c9 0 18 18 18 30a18 18 0 0 1-36 0C12 24 21 6 30 6z" fill="#2f6b3a"/><path d="M30 12c7 0 14 15 14 25a14 14 0 0 1-28 0c0-10 7-25 14-25z" fill="#b8dc7a"/><circle cx="30" cy="38" r="9" fill="#8a5a33"/><circle cx="27" cy="35" r="3" fill="#fff" fill-opacity=".35"/></symbol>
+<symbol id="berry" viewBox="0 0 60 60"><path d="M30 54C14 42 10 28 14 22c5-6 12-3 16-3s11-3 16 3c4 6 0 20-16 32z" fill="#e0314b"/><path d="M20 24q4-4 8-2" stroke="#fff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="#ffe28a"><circle cx="22" cy="32" r="1.6"/><circle cx="32" cy="30" r="1.6"/><circle cx="38" cy="38" r="1.6"/><circle cx="27" cy="42" r="1.6"/></g><path d="M30 19l-9-8 9 3 9-3z" fill="#3c9a4e"/></symbol>
+<symbol id="hippoHead" viewBox="0 0 100 90"><circle cx="22" cy="18" r="11" fill="#7a7596"/><circle cx="78" cy="18" r="11" fill="#7a7596"/><ellipse cx="50" cy="48" rx="42" ry="36" fill="url(#gBody)"/><ellipse cx="50" cy="62" rx="30" ry="21" fill="url(#gSnout)" stroke="#34304a" stroke-width="2.5"/><circle cx="40" cy="58" r="3" fill="#34304a"/><circle cx="60" cy="58" r="3" fill="#34304a"/><circle cx="33" cy="38" r="4" fill="#34304a"/><circle cx="67" cy="38" r="4" fill="#34304a"/><path d="M42 70q8 6 16 0" stroke="#34304a" stroke-width="2.5" fill="none" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<!-- ============ HERO: a note + a taped-in polaroid of the pond ============ -->
+<header class="top">
+  <div class="intro">
+    <p class="hello">hi <span class="anna">Anna</span>,</p>
+    <!-- ✏️ Edit the intro text here -->
+    <h1>i made you a hippo website.</h1>
+    <p class="lede">yes it's random. yes it's all for you. everything on here is vegan, so no cows were involved (i checked). poke the hippo. feed it. say hi to the pets.</p>
+    <p class="hand arrow">the pond is on the right →<br>(or below, if you're on your phone)</p>
+  </div>
+
+  <div class="scene">
+    <figure class="polaroid">
+      <div class="pond" id="pond">
+        <div class="say" id="say">psst. boop me.</div>
+        <svg class="torii" viewBox="0 0 200 150" aria-hidden="true"><path d="M10 28q90 14 180 0l-6 16q-84 10-168 0z" fill="#c2362f"/><rect x="22" y="44" width="14" height="100" fill="#d4453d"/><rect x="164" y="44" width="14" height="100" fill="#d4453d"/><rect x="34" y="62" width="132" height="9" fill="#a82a24"/></svg>
+        <svg id="hippo" viewBox="0 0 300 260" role="img" aria-label="A chubby hippo. Tap its nose.">
+          <g class="ear"><circle cx="72" cy="62" r="24" fill="#7a7596"/><circle cx="72" cy="62" r="12" fill="#f4b9c6"/></g>
+          <g class="ear"><circle cx="228" cy="62" r="24" fill="#7a7596"/><circle cx="228" cy="62" r="12" fill="#f4b9c6"/></g>
+          <ellipse cx="150" cy="140" rx="118" ry="96" fill="url(#gBody)"/>
+          <ellipse cx="120" cy="86" rx="60" ry="28" fill="#fff" fill-opacity=".16"/>
+          <ellipse cx="150" cy="170" rx="82" ry="56" fill="url(#gSnout)" stroke="#34304a" stroke-width="4"/>
+          <ellipse cx="128" cy="140" rx="30" ry="9" fill="#fff" fill-opacity=".3"/>
+          <ellipse cx="120" cy="152" rx="9" ry="12" fill="#34304a"/><ellipse cx="180" cy="152" rx="9" ry="12" fill="#34304a"/>
+          <path class="mouth-shut" d="M112 196Q150 220 188 196" fill="none" stroke="#34304a" stroke-width="5" stroke-linecap="round"/>
+          <ellipse class="mouth-open" cx="150" cy="202" rx="30" ry="17" fill="#5b1a2b" stroke="#34304a" stroke-width="4"/>
+          <circle cx="104" cy="98" r="15" fill="#fff"/><circle cx="196" cy="98" r="15" fill="#fff"/>
+          <g class="pupils" id="pupils">
+            <g class="dot-eye"><circle cx="104" cy="99" r="8" fill="#34304a"/><circle cx="196" cy="99" r="8" fill="#34304a"/><circle cx="107" cy="95" r="3" fill="#fff"/><circle cx="199" cy="95" r="3" fill="#fff"/></g>
+            <g class="heart-eye" fill="#c2314d"><path d="M104 108C92 98 94 88 101 88c3 0 3 3 3 4 0-1 0-4 3-4 7 0 9 10-3 20z"/><path d="M196 108c-12-10-10-20-3-20 3 0 3 3 3 4 0-1 0-4 3-4 7 0 9 10-3 20z"/></g>
+          </g>
+          <ellipse class="lid" cx="104" cy="98" rx="16" ry="16" fill="#9a95b8"/><ellipse class="lid" cx="196" cy="98" rx="16" ry="16" fill="#9a95b8"/>
+          <ellipse class="blush" cx="66" cy="142" rx="16" ry="9" fill="#f4a3b4"/><ellipse class="blush" cx="234" cy="142" rx="16" ry="9" fill="#f4a3b4"/>
+          <path d="M150 48V26" stroke="#245238" stroke-width="4" stroke-linecap="round"/><path d="M150 30Q128 12 122 32Q138 40 150 30z" fill="#5fae78"/><path d="M150 30Q172 12 178 32Q162 40 150 30z" fill="#7cc592"/>
+        </svg>
+        <div class="water" aria-hidden="true"><svg viewBox="0 0 800 90" preserveAspectRatio="none"><path d="M0 30Q50 8 100 30T200 30T300 30T400 30T500 30T600 30T700 30T800 30V90H0z" fill="#8fcfc0" fill-opacity=".85"/></svg></div>
+        <svg class="lotus" style="left:40%" viewBox="0 0 60 40" aria-hidden="true"><ellipse cx="30" cy="34" rx="28" ry="5" fill="#3c9a4e"/><path d="M30 32c-12-2-14-14-6-20 2 8 6 12 6 20zM30 32c12-2 14-14 6-20-2 8-6 12-6 20zM30 32c-6-4-4-16 0-22 4 6 6 18 0 22z" fill="url(#gPetal)"/></svg>
+        <svg class="lotus" style="left:68%;width:10%;animation-delay:1.2s" viewBox="0 0 60 40" aria-hidden="true"><ellipse cx="30" cy="34" rx="28" ry="5" fill="#3c9a4e"/><path d="M30 32c-12-2-14-14-6-20 2 8 6 12 6 20zM30 32c12-2 14-14 6-20-2 8-6 12-6 20zM30 32c-6-4-4-16 0-22 4 6 6 18 0 22z" fill="url(#gPetal)"/></svg>
+        <!-- Dog & cat (tap them). Recolor the fills to match the real pets. -->
+        <button class="pet dog" id="dog" aria-label="Pet the dog"><span class="pbub" id="dogSay">woof!!</span>
+          <svg viewBox="0 0 100 90"><path d="M84 58q14-8 10-24" stroke="#c98a45" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="66" rx="34" ry="20" fill="url(#gGold)"/><ellipse cx="22" cy="30" rx="10" ry="20" fill="#a8742f" transform="rotate(14 22 30)"/><ellipse cx="78" cy="30" rx="10" ry="20" fill="#a8742f" transform="rotate(-14 78 30)"/><circle cx="50" cy="36" r="26" fill="url(#gGold)"/><ellipse cx="50" cy="46" rx="14" ry="10" fill="#f6e2bb"/><ellipse cx="50" cy="41" rx="5" ry="3.5" fill="#34304a"/><circle cx="39" cy="32" r="3.5" fill="#34304a"/><circle cx="61" cy="32" r="3.5" fill="#34304a"/><path d="M45 52q5 7 10 0z" fill="#f08fa4"/></svg></button>
+        <button class="pet cat" id="cat" aria-label="Pet the cat"><span class="pbub" id="catSay">mrrp.</span>
+          <svg viewBox="0 0 100 90"><path d="M16 60q-14-4-8-24" stroke="#8d8aa3" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="66" rx="32" ry="20" fill="#a9a6bd"/><path d="M26 22l4-18 16 12zM74 22l-4-18-16 12z" fill="#8d8aa3"/><path d="M31 18l2-9 7 6zM69 18l-2-9-7 6z" fill="#f4b9c6"/><circle cx="50" cy="38" r="25" fill="#bdbad0"/><path d="M42 18v8M50 16v9M58 18v8" stroke="#8d8aa3" stroke-width="3" stroke-linecap="round"/><ellipse cx="39" cy="38" rx="3.5" ry="5" fill="#34304a"/><ellipse cx="61" cy="38" rx="3.5" ry="5" fill="#34304a"/><path d="M47 46h6l-3 4z" fill="#f08fa4"/><path d="M26 44l-12-2M26 49l-12 3M74 44l12-2M74 49l12 3" stroke="#fff" stroke-width="1.5"/></svg></button>
+      </div>
+      <figcaption><span class="hand">anna's pond</span><span class="stamp" aria-hidden="true">1 of 1<br>not a<br>bootleg</span></figcaption>
+    </figure>
+    <div class="tray" id="tray"></div>
+    <p class="hand shelf">snack shelf: tap one and toss it in</p>
+  </div>
+</header>
+
+<main>
+<!-- ============ NOTEBOOK PAGE: tap a line ============ -->
+<section class="notebook" id="notebook">
+  <h2>stuff i've noticed about you</h2>
+  <p class="hand tiny">(tap a line)</p>
+  <ul class="list" id="list"></ul>
+  <p class="hand ps">p.s. the bootleg anime figure repost?? NO. limited edition. one of one.</p>
+</section>
+
+<!-- ============ DUSK: tiny kid ============ -->
+<div class="wave" aria-hidden="true"><svg viewBox="0 0 800 40" preserveAspectRatio="none"><path d="M0 40V20Q100 0 200 18T400 20T600 18T800 20V40z"/></svg></div>
+<section class="dusk">
+  <div class="moon" aria-hidden="true"><svg viewBox="0 0 80 80"><path d="M52 8a34 34 0 1 0 20 52A28 28 0 0 1 52 8z" fill="#fff3c4"/></svg></div>
+  <h2>somebody needs looking after</h2>
+  <p class="hand soft">you're SO good with little kids. so, here's a tiny one. be gentle (you will be).</p>
+  <div id="kid">
+    <svg viewBox="0 0 200 240" role="img" aria-label="A cute chibi kid in a hippo onesie">
+      <ellipse cx="100" cy="230" rx="70" ry="8" fill="#000" fill-opacity=".25"/>
+      <path d="M52 228c-6-40 6-72 48-72s54 32 48 72z" fill="#b9b4d6"/><path d="M62 208q38 14 76 0" stroke="#fff" stroke-opacity=".4" stroke-width="5" fill="none"/>
+      <g class="plush"><use href="#hippoHead" x="64" y="160" width="72" height="64"/></g>
+      <g class="head">
+        <circle cx="46" cy="52" r="20" fill="#7a7596"/><circle cx="154" cy="52" r="20" fill="#7a7596"/><circle cx="46" cy="52" r="9" fill="#f4b9c6"/><circle cx="154" cy="52" r="9" fill="#f4b9c6"/>
+        <ellipse cx="100" cy="88" rx="68" ry="62" fill="url(#gBody)"/>
+        <ellipse cx="100" cy="96" rx="50" ry="46" fill="#ffe3cf"/><ellipse cx="82" cy="78" rx="22" ry="9" fill="#fff" fill-opacity=".4"/>
+        <path d="M62 62q38-26 76 0q-14-6-38-4q-24-2-38 4z" fill="#6b4a33"/>
+        <g class="e-o"><circle cx="78" cy="96" r="8" fill="#34304a"/><circle cx="122" cy="96" r="8" fill="#34304a"/><circle cx="81" cy="92" r="3" fill="#fff"/><circle cx="125" cy="92" r="3" fill="#fff"/></g>
+        <g class="e-h" stroke="#34304a" stroke-width="5" fill="none" stroke-linecap="round"><path d="M68 98q10-12 20 0M112 98q10-12 20 0"/></g>
+        <g class="e-s" stroke="#34304a" stroke-width="5" stroke-linecap="round"><path d="M68 98h20M112 98h20"/></g>
+        <ellipse cx="64" cy="112" rx="10" ry="6" fill="#f4a3b4" fill-opacity=".8"/><ellipse cx="136" cy="112" rx="10" ry="6" fill="#f4a3b4" fill-opacity=".8"/>
+        <path class="m-s" d="M90 116q10 8 20 0" stroke="#34304a" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <ellipse class="m-o" cx="100" cy="118" rx="9" ry="8" fill="#5b1a2b"/>
+        <path class="m-w" d="M86 112q14 18 28 0z" fill="#5b1a2b"/>
+        <g class="hands"><circle cx="78" cy="96" r="17" fill="#ffd0b5" stroke="#e8b498" stroke-width="2"/><circle cx="122" cy="96" r="17" fill="#ffd0b5" stroke="#e8b498" stroke-width="2"/></g>
+      </g>
+      <g class="blanket"><path d="M44 224c-4-26 4-50 56-50s60 24 56 50z" fill="#cfe5d0" stroke="#34304a" stroke-width="3"/><g fill="#fff" fill-opacity=".85"><circle cx="70" cy="204" r="3"/><circle cx="100" cy="196" r="3"/><circle cx="130" cy="204" r="3"/></g></g>
+      <text class="zzz" x="140" y="30">z z Z</text>
+    </svg>
+  </div>
+  <p class="hand kidsay" id="kidSay">hi hi hi!!</p>
+  <div class="hearts" id="hearts" aria-label="Happiness"><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span></div>
+  <div class="pills">
+    <button class="pill" data-act="feed">🍪 oat cookie</button><button class="pill" data-act="peek">🙈 peekaboo</button><button class="pill" data-act="plush">🧸 plushie</button><button class="pill" data-act="play">🎈 play</button><button class="pill" data-act="nap">🌙 tuck in</button>
+  </div>
+</section>
+<div class="wave flip" aria-hidden="true"><svg viewBox="0 0 800 40" preserveAspectRatio="none"><path d="M0 40V20Q100 0 200 18T400 20T600 18T800 20V40z"/></svg></div>
+
+<!-- ============ NOTE JAR ============ -->
+<section class="jarsec">
+  <h2>a jar of notes</h2>
+  <button class="jar" id="jar" aria-label="Pull a note from the jar">
+    <svg viewBox="0 0 140 170" aria-hidden="true"><clipPath id="jc"><path d="M24 34h92v100q0 22-22 22H46q-22 0-22-22z"/></clipPath>
+      <g clip-path="url(#jc)"><rect x="24" y="40" width="92" height="120" fill="#fff" fill-opacity=".5"/>
+      <rect x="36" y="96" width="30" height="20" rx="2" fill="#ffe56b" transform="rotate(-14 51 106)"/><rect x="62" y="104" width="32" height="20" rx="2" fill="#f7d4da" transform="rotate(10 78 114)"/><rect x="40" y="122" width="34" height="20" rx="2" fill="#cfe5d0" transform="rotate(6 57 132)"/><rect x="76" y="124" width="30" height="20" rx="2" fill="#dcebf7" transform="rotate(-8 91 134)"/><rect x="50" y="76" width="28" height="18" rx="2" fill="#e3def5" transform="rotate(18 64 85)"/></g>
+      <path d="M24 34h92v100q0 22-22 22H46q-22 0-22-22z" fill="#fff" fill-opacity=".18" stroke="#34304a" stroke-width="4"/><path d="M34 50v70" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-opacity=".7"/>
+      <rect x="18" y="14" width="104" height="22" rx="7" fill="#8f8aae" stroke="#34304a" stroke-width="4"/></svg>
+  </button>
+  <div class="slip" id="slip" aria-live="polite">tap the jar. there's a bunch of stuff in there.</div>
+</section>
+
+<!-- ============ ENVELOPE ============ -->
+<section class="mail">
+  <button class="env" id="envBtn" aria-expanded="false" aria-controls="letter">open this, Anna</button>
+  <div class="letter" id="letter"><div>
+    <!-- ✏️ WRITE YOUR OWN LETTER HERE (use <span class="anna"></span> for her name) -->
+    <div class="sheet">
+      <p>Dear <span class="anna">Anna</span>,</p>
+      <p>i wanted to make you something that's actually you. hippos, obviously. tofu and almond milk, because i pay attention. your dog and your cat, because they're family. and a quiet corner, because you deserve one.</p>
+      <p>you said you sometimes feel like a bootlegged anime figure. nooo. you're the limited edition. one of one. please do not remove from my life.</p>
+      <p>you're kind, and you're soft, and you're SO good with kids. i think about that more than i say. thank you for being exactly this much yourself.</p>
+      <p>also i'd absolutely share my last vegan cookie with you. that's real love. ok bye.</p>
+      <p class="sign">love, me 🦛</p>
+    </div>
+  </div></div>
+</section>
+</main>
+<footer><p class="hand">made by hand, for one person. (oat milk not included)</p></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
